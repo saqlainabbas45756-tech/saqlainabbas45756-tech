@@ -1,5 +1,8 @@
-### Hello I am Saqlain Abbas
-# 💻 Tech Stack:
+# 👋 HELLO, I AM SAQLAIN ABBAS 
+
+
+
+# 💻 Tech Stack: 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=saqlainabbas45756-tech&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
